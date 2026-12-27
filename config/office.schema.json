@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "office_profile",
+  "description": "離線書狀排版 CLI 的事務所設定（office_profile）。正式 CLI 只吃 --config 指定的設定檔；缺欄、空字串或 placeholder 值一律報錯，不預設載入任何範例值。",
+  "type": "object",
+  "required": ["firm_name", "lawyer_name", "address", "postal_code", "phone", "fax"],
+  "additionalProperties": false,
+  "properties": {
+    "firm_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "事務所名稱（例：測試法律事務所）。不得為空或 placeholder。"
+    },
+    "lawyer_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "律師姓名（含「律師」二字，例：測試律師）。不得為空或 placeholder。"
+    },
+    "address": {
+      "type": "string",
+      "minLength": 1,
+      "description": "事務所地址。不得為空或 placeholder。"
+    },
+    "postal_code": {
+      "type": "string",
+      "minLength": 1,
+      "description": "郵遞區號。不得為空或 placeholder。"
+    },
+    "phone": {
+      "type": "string",
+      "minLength": 1,
+      "description": "市話（例：02-0000-0000）。不得為空或 placeholder。"
+    },
+    "fax": {
+      "type": "string",
+      "minLength": 1,
+      "description": "傳真。不得為空或 placeholder。"
+    },
+    "email": {
+      "type": "string",
+      "description": "電子郵件（選填）。"
+    },
+    "deliver_agent": {
+      "type": "string",
+      "description": "送達代收人（選填）。"
+    },
+    "second_lawyer": {
+      "type": "string",
+      "description": "共同代理人第二位律師（選填）。"
+    }
+  }
+}

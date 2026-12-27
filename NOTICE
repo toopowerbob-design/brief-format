@@ -1,0 +1,6 @@
+brief-format
+
+簡體字集 src/brief_format/engine/tw_simplified_charset.txt 由 OpenCC（https://github.com/BYVoid/OpenCC，
+Apache License 2.0）的字典整理而成，並依台灣常用標準字調整。
+
+本專案不附字型。標楷體隨 Windows 與 Microsoft Office 提供；全字庫正楷體請自行到全字庫官方網站下載。

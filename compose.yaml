@@ -1,0 +1,14 @@
+services:
+  brief-format:
+    build: .
+    # 只開在本機。要給內網使用，把 127.0.0.1 換成這台機器的內網位址；本服務沒有登入機制，不要開到公網。
+    ports: ["127.0.0.1:8080:8080"]
+    read_only: true
+    tmpfs: ["/tmp:size=512m"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    restart: unless-stopped
+    # 要套用事務所設定時取消註解：
+    # volumes: ["./config/my-office.json:/config/office.json:ro"]
+    # command: ["brief-format", "serve", "--host", "0.0.0.0", "--port", "8080", "--config", "/config/office.json"]

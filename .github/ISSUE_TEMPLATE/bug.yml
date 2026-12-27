@@ -1,0 +1,26 @@
+name: 回報問題
+description: 排版結果不對、程式停下或出錯
+body:
+  - type: checkboxes
+    attributes:
+      label: 個資確認
+      options:
+        - label: 我貼的文字、附檔與截圖都是虛構內容，沒有真實的姓名、案號或案情
+          required: true
+  - type: input
+    attributes:
+      label: 版本與作業系統
+      placeholder: brief-format 0.1.0，Windows 11
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 怎麼重現
+      description: 執行的指令，以及一段虛構的原稿
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 預期結果與實際結果
+    validations:
+      required: true

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brief-format"
+dynamic = ["version"]
+description = "台灣訴訟書狀自動排版：純文字或 Word 進，法院版面的 Word 出。離線執行。"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["python-docx>=1.2,<2", "lxml>=5"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+brief-format = "brief_format.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "brief_format.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = true
+
+[tool.setuptools.package-data]
+"*" = ["*.txt", "*.html"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

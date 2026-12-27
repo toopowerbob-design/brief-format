@@ -1,0 +1,10 @@
+.git
+tests
+docs
+examples
+*.egg-info
+__pycache__
+build
+dist
+.venv
+config/my-office.json

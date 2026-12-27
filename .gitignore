@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+config/my-office.json
+# 書狀不進版本庫
+*.docx
+*.pdf
+.env

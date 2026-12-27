@@ -1,0 +1,10 @@
+{
+  "firm_name": "測試法律事務所",
+  "lawyer_name": "測試律師",
+  "address": "測試市測試區範例路1號",
+  "postal_code": "10000",
+  "phone": "02-0000-0000",
+  "fax": "02-0000-0001",
+  "email": "test@invalid.example",
+  "deliver_agent": "測試代收人"
+}
